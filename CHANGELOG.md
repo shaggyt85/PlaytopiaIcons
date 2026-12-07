@@ -7,6 +7,14 @@ y este proyecto sigue [Semantic Versioning](https://semver.org/lang/es/).
 
 ---
 
+## [1.13.0] - 2026-12-07
+
+### Agregado
+
+- Los 21 iconos de Lucide (lucide-static 0.575.0) que el CRM (PlaytopiaFront) dibujaba a mano y la 1.12.0 no traía, para que el CRM deje de tener iconos sueltos (`Icons.tsx`, `pendingIcons.tsx` y los SVG en línea de sus pantallas):
+  - `IconLoArchive`, `IconLoArrowUpDown`, `IconLoAtSign`, `IconLoBadgeCheck`, `IconLoCircleArrowRight`, `IconLoClipboard`, `IconLoCloudUpload`, `IconLoEllipsisVertical`, `IconLoEuro`, `IconLoFlaskConical`, `IconLoFunnel`, `IconLoHourglass`, `IconLoLanguages`, `IconLoLayers`, `IconLoLoaderCircle`, `IconLoPencil`, `IconLoPrinter`, `IconLoSquarePen`, `IconLoTag` e `IconLoWarehouse`.
+  - El que en lucide-static es un alias: `IconLoCircleHelp` (`circle-question-mark`).
+
 ## [1.12.0] - 2026-10-29
 
 ### Agregado
